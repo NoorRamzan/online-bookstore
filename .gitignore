@@ -1,0 +1,44 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+### Node.js ###
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Environment variables
+.env*
+!.env.example  # Keep example file while ignoring all others
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+logs/
+
+# Testing
+/coverage
+.nyc_output
+
+# Production
+/build
+/dist
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# System Files
+.DS_Store
+Thumbs.db
+
+### Cloudinary-Specific ###
+# Uploaded files cache
+uploads/
+temp_uploads/
+
+# Cloudinary local backups
+cloudinary_backup/
